@@ -1,0 +1,117 @@
+.mother-box{
+    width: 510px;
+    height: 500px;
+    border: 1px solid rgb(255, 255, 255);
+    /* position: absolute; */
+    gap: 10px;
+    display: flex;
+    background-color: blanchedalmond;
+}
+.box1{
+    width: 150px;
+    height: 170px;
+    border: 1px solid rgb(246, 245, 245);
+    position:fixed ;
+    top: 10px;
+    left: 10px;
+    background-color: aquamarine;
+}
+.box2{
+    width: 150px;
+    height: 100px;
+    border: 1px solid rgb(250, 247, 247);
+    position: fixed;
+    top: 10px;
+    left: 190px;
+    background-color: rgb(48, 10, 202);
+}
+.box3{
+    width: 150px;
+    height: 100px;
+    border: 1px solid rgb(248, 247, 247);
+    position: fixed;
+    top: 10px;
+    left: 360px;
+    background-color: rgb(255, 230, 3);
+}
+.box4{
+    width: 150px;
+    height: 75px;
+    border: 1px solid rgb(247, 246, 246);
+    position: fixed;
+    top: 190px;
+    left: 8px;
+    background-color: rgb(216, 17, 186);
+}
+.box5{
+    width: 150px;
+    height: 175px;
+    border: 1px solid rgb(247, 246, 246);
+    position: fixed;
+    top: 120px;
+    left: 188px;
+    background-color: rgb(9, 238, 246);
+}
+.box6{
+    width: 150px;
+    height: 75px;
+    border: 1px solid rgb(247, 246, 246);
+    position: fixed;
+    top: 120px;
+    left: 363px;
+    background-color: rgb(38, 41, 40);
+}
+.box7{
+    width: 150px;
+    height: 110px;
+    border: 1px solid rgb(247, 246, 246);
+    position: fixed;
+    top: 210px;
+    left: 363px;
+    background-color: rgb(237, 97, 16);
+}
+.box8{
+    width: 150px;
+    height: 140px;
+    border: 1px solid rgb(247, 246, 246);
+    position: fixed;
+    top: 280px;
+    left: 8px;
+    background-color: rgb(189, 175, 50);
+}
+.box9{
+    width: 150px;
+    height: 75px;
+   border: 1px solid rgb(247, 246, 246);
+    position: fixed;
+    top: 305px;
+    left: 188px;
+    background-color: rgb(96, 77, 191);
+}
+.box10{
+    width: 150px;
+    height: 170px;
+    border: 1px solid rgb(247, 246, 246);
+    position: fixed;
+    top: 335px;
+    left: 365px;
+    background-color: rgb(246, 127, 255);
+}
+.box11{
+    width: 150px;
+    height: 75px;
+    border: 1px solid rgb(247, 246, 246);
+    position: fixed;
+    top: 430px;
+    left: 8px;
+    background-color: rgb(215, 12, 16);
+}
+.box12{
+    width: 150px;
+    height: 100px;
+    border: 1px solid rgb(247, 246, 246);
+    position: fixed;
+    top: 400px;
+    left: 188px;
+    background-color: rgb(55, 73, 59);
+}
